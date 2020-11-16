@@ -10,6 +10,6 @@ Wobei
 * der Parameter **OUTPUT-FILE** den Pfad + Dateiname für den output beinhaltet. 
 * der optionale Parameter **-a** angibt, das der Ouput an das OUTPUT-FILE angehängt werden soll.
 * der optionale Parameter **-r** angibt, der Startbeleg nicht enthalten ist. 
-* der optionale Parameter **-adv** angibt das der advanced modus ausgeführt werden soll. 
+* der optionale Parameter **-adv** angibt, das der advanced Modus ausgeführt werden soll. 
 
 Wenn keine Parameter angegeben werden wird das Programm mit der GUI geöffnet. 
