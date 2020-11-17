@@ -11,7 +11,7 @@ Wobei
 * der optionale Parameter **-a** angibt, dass der Ouput an das OUTPUT-FILE angehängt werden soll.
 * der optionale Parameter **-r** angibt, der Startbeleg nicht enthalten ist. 
 * der optionale Parameter **-adv** angibt, dass der advanced Modus ausgeführt werden soll. 
-* der optionale Parameter **-fn** angibt, dass die output files nach dem **filenames** parameter benannt werden sollen.                      
- (e.g: 2depFiles filenames: xxx --> xxxdep1.json, xxxdep1.txt, xxxdep2.json, xxxdep2.txt). **Achtung:** funktioniert nur in Verbindung mit **-Adv**.
+* der optionale Parameter **-fn** angibt, dass die output Files nach dem **filenames** Parameter benannt werden sollen.                      
+ (e.g: 2depFiles filenames: xxx --> xxxdep1.json, xxxdep1.txt, xxxdep2.json, xxxdep2.txt). **Achtung:** Funktioniert nur in Verbindung mit **-adv**.
 
 Wenn keine Parameter angegeben werden wird das Programm mit der GUI geöffnet. 
